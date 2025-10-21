@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{1011985d-5299-4bed-a781-27331ebffd43}</ProjectGuid>
+    <RootNamespace>SatelitePhotos</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>E:\filament-v1.12.0\filament-v1.12.0\filament\include;E:\filament-v1.12.0\filament-v1.12.0\libs\utils\include;E:\filament-v1.12.0\filament-v1.12.0\libs\math\include;E:\filament-v1.12.0\filament-v1.12.0\libs\gltfio\include;E:\filament-v1.12.0\filament-v1.12.0\libs\filabridge\include;E:\filament-v1.12.0\filament-v1.12.0\libs\camutils\include;E:\filament-v1.12.0\filament-v1.12.0\libs\geometry\include;E:\filament-v1.12.0\filament-v1.12.0\libs\image\include;E:\filament-v1.12.0\filament-v1.12.0\libs\imageio\include;E:\filament-v1.12.0\filament-v1.12.0\filament\backend\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>E:\filament-v1.12.0\filament-v1.12.0\Soar\filament\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\filament\backend\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\utils\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\gltfio\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filabridge\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filamat\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\math\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\image\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\imageio\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\bluegl\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\bluevk\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\camutils\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\geometry\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filaflat\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\zstd\tnt\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\meshoptimizer\tnt\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\draco\tnt\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\mikktspace\Debug;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\smol-v\tnt\Debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>filament.lib;backend.lib;utils.lib;gltfio.lib;gltfio_core.lib;filabridge.lib;filamat.lib;math.lib;image.lib;imageio.lib;bluegl.lib;bluevk.lib;camutils.lib;geometry.lib;filaflat.lib;mikktspace.lib;smol-v.lib;opengl32.lib;gdi32.lib;user32.lib;shell32.lib;shlwapi.lib;zstd.lib;meshoptimizer.lib;dracodec.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <EntryPointSymbol>WinMainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>E:\filament-v1.12.0\filament-v1.12.0\filament\include;E:\filament-v1.12.0\filament-v1.12.0\libs\utils\include;E:\filament-v1.12.0\filament-v1.12.0\libs\math\include;E:\filament-v1.12.0\filament-v1.12.0\libs\gltfio\include;E:\filament-v1.12.0\filament-v1.12.0\libs\filabridge\include;E:\filament-v1.12.0\filament-v1.12.0\libs\camutils\include;E:\filament-v1.12.0\filament-v1.12.0\libs\geometry\include;E:\filament-v1.12.0\filament-v1.12.0\libs\image\include;E:\filament-v1.12.0\filament-v1.12.0\libs\imageio\include;E:\filament-v1.12.0\filament-v1.12.0\filament\backend\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>E:\filament-v1.12.0\filament-v1.12.0\Soar\filament\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\filament\backend\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\utils\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\gltfio\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filabridge\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filamat\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\math\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\image\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\imageio\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\bluegl\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\bluevk\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\camutils\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\geometry\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\libs\filaflat\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\zstd\tnt\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\meshoptimizer\tnt\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\draco\tnt\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\mikktspace\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\smol-v\tnt\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\spirv-tools\source\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\glslang\tnt\glslang\Release;E:\filament-v1.12.0\filament-v1.12.0\Soar\third_party\glslang\tnt\glslang\OSDependent\Windows\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>filament.lib;backend.lib;utils.lib;gltfio.lib;gltfio_core.lib;filabridge.lib;filamat.lib;math.lib;image.lib;imageio.lib;bluegl.lib;bluevk.lib;camutils.lib;geometry.lib;filaflat.lib;mikktspace.lib;smol-v.lib;opengl32.lib;gdi32.lib;user32.lib;shell32.lib;shlwapi.lib;zstd.lib;meshoptimizer.lib;dracodec.lib;SPIRV-Tools.lib;glslang.lib;OSDependent.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <EntryPointSymbol>WinMainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="main.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
